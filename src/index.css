@@ -1,0 +1,29 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Base Setup Dark Mode */
+body {
+  @apply bg-zinc-950 text-zinc-100 font-sans antialiased;
+  scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar Premium */
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  @apply bg-zinc-950;
+}
+
+::-webkit-scrollbar-thumb {
+  @apply bg-zinc-800 rounded-full hover:bg-orange-600 transition-colors;
+}
+
+/* Utilitas Tambahan */
+@layer utilities {
+  .text-glow {
+    text-shadow: 0 0 20px rgba(249, 115, 22, 0.3);
+  }
+}
